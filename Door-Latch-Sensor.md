@@ -1,9 +1,9 @@
-(W202 body)[https://www.youtube.com/watch?v=4kiQZWyEIvA] similar to w203
+[W202 body](https://www.youtube.com/watch?v=4kiQZWyEIvA) similar to w203
 
-(AutoHous AZ Part)[https://www.autohausaz.com/pn/0015458714]
+[AutoHous AZ Part](https://www.autohausaz.com/pn/0015458714)
 
 ### P/N: 0015458714 Hella OEM
-** Description: **
+**Description:**
 Threaded Mount Contact Switch; 2 Spade Connections
 As needed for interior lights, parking brake switch, etc. Please verify appearance and mount type of existing unit prior to ordering.
 Cross References:
