@@ -3,3 +3,7 @@
 
 https://www.youtube.com/watch?v=TQsVok6BC50
 
+How to remove SRT6 Supercharger:
+https://www.pelicanparts.com/techarticles/Mercedes-SLK230/89-ENGINE-Supercharger_Removal/89-ENGINE-Supercharger_Removal.htm
+
+
